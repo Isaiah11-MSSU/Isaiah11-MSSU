@@ -10,7 +10,7 @@ title: "Isaiah Padello Portfolio - Home"
         </p>
       </div>
       <div class="hero-buttons">
-        <a href="{{ site.baseurl}}/portfolio/" class="btn btn-primary">My Work</a>
-        <a href="{{ site.baseurl}}/resume/" class="btn btn-secondary">About Me</a>
+        <a href="{{ site.baseurl}}/portfolio" class="btn btn-primary">My Work</a>
+        <a href="{{ site.baseurl}}/about" class="btn btn-secondary">About Me</a>
       </div>
 </section>
