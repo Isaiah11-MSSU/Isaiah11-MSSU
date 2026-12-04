@@ -11,24 +11,12 @@ title: "About Me"
         <img src="https://mssulions.com/images/2026/8/5/Isaiah_Padello.jpg?width=146" />
         <div class="text">
             <h2>Introduction</h2>
-            <p>A little paragraph introduction that gives a sense of what you do, who you are, where you’re from, and why you created this website. This is the most likely part of the page to be read in full.</p>
+            <p> My name is Isaiah Padello, I am college student-athlete. I am currently in the transfer portal trying to find a new school and a passion of mine is football.</p>
         </div>
     </section>
 </section>
 <section class="interests">
     <h2>Interests and Hobbies</h2>
-    <p>I love immersive stories and want to explore various media in which those stories can be shared.  Please explore my portfolio to see my style and storytelling exercise.</p>
+    <p>I love to play football and also in my free time I like to go to the beach and hangout with my dog.</p>
 </section>
-<section class="experience">
-    <ul class="experience__list">
-        <li>
-            <span class="agency">Agency</span>
-            <time datetime="2026">2026</time>
-        </li>
-        <li>
-            <span class="agency">Agency</span>
-            <time datetime="2025">2025</time>
-        </li>
-    </ul>
-        
-</section>
+
