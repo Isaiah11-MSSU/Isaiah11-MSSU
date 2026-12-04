@@ -8,11 +8,11 @@ hero: "Contact me"
   <header class="contact-header">
     <h1>Let's get in touch</h1>
     <p class="contact-intro">
-      Interested in collaborating on a film, installation, or production project? Reach out directly below.
+      An athlete looking for new opportunities.
     </p>
   </header>
 
   <div class="contact-methods">
-  {% include contact.html email="email@email.com" phone="(555)555-5555" %}
+  {% include contact.html email="zeekp808@gmail.com" phone="8082204711" %}
   </div>
 </section>
