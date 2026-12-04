@@ -13,7 +13,7 @@ hero: "Portfolio"
     <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/proto/4i2BOvAz9Gl3wQqWtT2Uha/This-is-your-Chance?node-id=31-94&embed-host=share" allowfullscreen></iframe>
     {% endcapture %}
 
-    {% include portfolio_item.html embed=clock caption="Clock in Figma"  description="I created and designed an animated clock in figma." %}
+    {% include portfolio_item.html embed=Clock caption="Clock in Figma"  description="I created and designed an animated clock in figma." %}
 
      {% capture Brand %}
     <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/wkZoG5IeehvZV7VncGEcJM/Brand-Guidelines-template-Free--Community---Copy-?node-id=6-63&embed-host=share" allowfullscreen></iframe>
